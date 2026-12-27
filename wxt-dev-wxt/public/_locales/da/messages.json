@@ -1,0 +1,1256 @@
+{
+  "extName": {
+    "message": "Free Game Claimer: Epic, Steam, GOG, Prime",
+    "description": "Extension name in the browser's extension list and on the store pages. At most 45 characters (addons.mozilla.org limit). Keep \"Free Game Claimer\" and the store names in English."
+  },
+  "extDescription": {
+    "message": "Hæv automatisk gratis spil fra Epic Games Store, Steam, GOG, IndieGala og Prime Gaming. Du skal bare være logget ind.",
+    "description": "Short description in the browser's extension list and on the store pages. At most 132 characters (Chrome Web Store limit). Keep the store names in English."
+  },
+  "extActionTitle": {
+    "message": "Free Game Claimer",
+    "description": "Tooltip on the extension's toolbar button. The product name: keep it in English."
+  },
+  "catalogLocale": {
+    "message": "da",
+    "description": "Not shown. Set it to this file's folder name (for example de or pt_BR): it picks the plural rules for counts such as \"3 games claimed\"."
+  },
+  "headerClaimedCount_one": {
+    "message": "$COUNT$ spil indløst",
+    "description": "Popup header, under the extension name: how many games it has claimed so far. Form for counts your language treats as singular.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "headerClaimedCount_other": {
+    "message": "$COUNT$ spil indløst",
+    "description": "Popup header, under the extension name: how many games it has claimed so far. Form for all other counts.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "47"
+      }
+    }
+  },
+  "headerClaimingStatus": {
+    "message": "Indløser…",
+    "description": "Popup header, after the claimed count (\"47 games claimed   Claiming…\", set apart by spacing) while a claim run is going on."
+  },
+  "headerClaimingProgress": {
+    "message": "Indløser $CURRENT$ af $TOTAL$",
+    "description": "Popup header, after the claimed count (\"47 games claimed   Claiming 2 of 5\", set apart by spacing), while a run opens claim tabs for two or more games of one store: which one it is on, of how many. $CURRENT$ is that number, $TOTAL$ how many.",
+    "placeholders": {
+      "current": {
+        "content": "$1",
+        "example": "2"
+      },
+      "total": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "headerNextEpicGame": {
+    "message": "Næste Epic-spil om $TIME$",
+    "description": "Popup header, after the claimed count, while Epic's next claim waits (\"47 games claimed   Next Epic game in 3:40\"). $TIME$ is the time left as minutes:seconds. Keep Epic in English.",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "3:40"
+      }
+    }
+  },
+  "headerNextEpicGameTip": {
+    "message": "Epic beder ofte om en captcha efter mere end 3 indløsninger på 5 minutter, så den næste venter.",
+    "description": "Tooltip on the \"i\" next to the wait in the popup header: why Epic's next claim waits. Keep Epic in English."
+  },
+  "lastCheckJustNow": {
+    "message": "Tjekket lige nu",
+    "description": "Popup, under the Check now button and at the top of the Free Games tab: when the extension last checked the stores. What the check found follows it (lastCheckSummary). Shown for a check less than a minute ago."
+  },
+  "lastCheckToday": {
+    "message": "Tjekket kl. $TIME$",
+    "description": "Popup, under the Check now button and at the top of the Free Games tab: when the extension last checked the stores. What the check found follows it (lastCheckSummary). $TIME$ is the time of a check earlier today (14:05).",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "14:05"
+      }
+    }
+  },
+  "lastCheckEarlier": {
+    "message": "Tjekket den $DATE$",
+    "description": "Popup, under the Check now button and at the top of the Free Games tab: when the extension last checked the stores. What the check found follows it (lastCheckSummary). $DATE$ is the day and time of an older check (Dec 11, 14:05).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "Dec 11, 14:05"
+      }
+    }
+  },
+  "newGamesCount_one": {
+    "message": "$COUNT$ nyt spil",
+    "description": "Popup, after when the stores were last checked: how many listed games the popup hasn't shown before. Form for counts your language treats as singular.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "newGamesCount_other": {
+    "message": "$COUNT$ nye spil",
+    "description": "Popup, after when the stores were last checked: how many listed games the popup hasn't shown before. Form for every other count.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "newGamesNone": {
+    "message": "ingen nye spil",
+    "description": "Popup, after when the stores were last checked: no listed game is new since the popup was last opened. Starts lowercase, as it follows \"Checked at 14:05\" in lastCheckSummary."
+  },
+  "lastCheckSummary": {
+    "message": "$CHECKED$, $FOUND$",
+    "description": "Popup, under the Check now button and at the top of the Free Games tab: $CHECKED$ is when the stores were last checked (\"Checked at 14:05\"), $FOUND$ what that check found (\"2 new games\", \"no new games\"). Use your language's comma.",
+    "placeholders": {
+      "checked": {
+        "content": "$1",
+        "example": "Checked at 14:05"
+      },
+      "found": {
+        "content": "$2",
+        "example": "2 new games"
+      }
+    }
+  },
+  "checkTimesSummary": {
+    "message": "$CHECKED$, $NEXT$",
+    "description": "Popup, Settings tab, under the Auto-claim switch: $CHECKED$ is when the stores were last checked (\"Checked at 14:05\"), $NEXT$ when the next check comes (\"next at 20:05\"). Use your language's comma.",
+    "placeholders": {
+      "checked": {
+        "content": "$1",
+        "example": "Checked at 14:05"
+      },
+      "next": {
+        "content": "$2",
+        "example": "next at 20:05"
+      }
+    }
+  },
+  "nextCheckToday": {
+    "message": "næste kl. $TIME$",
+    "description": "Popup, Settings tab, after when the stores were last checked: $TIME$ is the time of the next check later today (20:05). Starts lowercase, as it follows \"Checked at 14:05\" and a comma.",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "20:05"
+      }
+    }
+  },
+  "nextCheckLater": {
+    "message": "næste den $DATE$",
+    "description": "Popup, Settings tab, after when the stores were last checked: $DATE$ is the day and time of the next check on another day (Dec 20, 08:00). Starts lowercase, as it follows a comma.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "Dec 20, 08:00"
+      }
+    }
+  },
+  "nextCheckBrowserStart": {
+    "message": "næste gang browseren starter",
+    "description": "Popup, Settings tab, after when the stores were last checked: the schedule is \"When the browser starts\". Starts lowercase, as it follows a comma."
+  },
+  "nextCheckSoon": {
+    "message": "næste tjek snart",
+    "description": "Popup, Settings tab, after when the stores were last checked: the next check is due within a minute. Starts lowercase, as it follows a comma."
+  },
+  "gameNewTag": {
+    "message": "Nyt",
+    "description": "Popup, Free Games tab: a small tag before a game's store name when the popup hasn't shown that game before."
+  },
+  "sponsorPill": {
+    "message": "Donér",
+    "description": "Small button-like link after a heart in the popup header's right corner; opens the website's donate page. About 10 characters fit."
+  },
+  "sponsorPillTooltip": {
+    "message": "Donér én gang eller månedligt. Fra $$5 om måneden vises dit navn i README.",
+    "description": "Tooltip on the header's Donate link. Write $$ for a dollar sign: $$5 shows as $5."
+  },
+  "tabsLabel": {
+    "message": "Sektioner",
+    "description": "Screen-reader name for the two tabs at the top of the popup (Settings, Free Games)."
+  },
+  "settingsTab": {
+    "message": "Indstillinger",
+    "description": "First of the two tabs at the top of the popup. Each tab gets half of the popup's 360 px width."
+  },
+  "freeGamesTab": {
+    "message": "Gratis spil",
+    "description": "Second of the two tabs at the top of the popup: the games that are free now. Each tab gets half of the popup's 360 px width."
+  },
+  "claimedTab": {
+    "message": "Indløste",
+    "description": "Third tab: the games the extension has claimed, newest first."
+  },
+  "claimedEmpty": {
+    "message": "Spil, som udvidelsen indløser, vises her.",
+    "description": "Claimed tab, while no game is listed."
+  },
+  "claimedSearchLabel": {
+    "message": "Søg efter indløste spil",
+    "description": "Claimed tab: placeholder and label of the search field above the list, shown once the list is long. It filters the list by game title."
+  },
+  "claimedSearchEmpty": {
+    "message": "Intet indløst spil matcher.",
+    "description": "Claimed tab, when no game title matches the search."
+  },
+  "claimedOlderNote": {
+    "message": "Spil indløst før version 4.3 kan mangle.",
+    "description": "Claimed tab, under the list: the list began with version 4.3, so the claimed count in the header can be higher than the list."
+  },
+  "claimedExport": {
+    "message": "Eksporter CSV",
+    "description": "Claimed tab: button that downloads the list as a CSV file."
+  },
+  "autoClaimSwitch": {
+    "message": "Automatisk indløsning",
+    "description": "Settings: label of the on/off switch for scheduled checks. Shares a row with the Claim now button."
+  },
+  "autoCheckSwitch": {
+    "message": "Automatisk tjek",
+    "description": "Settings: label of the switch for scheduled checks while \"List only, don't claim\" is on, in place of Auto-claim: the checks then only list games. Shares a row with the Check now button; keep it as short as Auto-claim."
+  },
+  "autoClaimPaused": {
+    "message": "pauset",
+    "description": "Settings: shown after the Auto-claim switch, in grey, while it is off."
+  },
+  "claimNowButton": {
+    "message": "Indløs nu",
+    "description": "Button that checks every store and claims what's free right away. Shares a row with the Auto-claim switch and doesn't wrap: keep it short."
+  },
+  "claimNowButtonBusy": {
+    "message": "Indløser…",
+    "description": "The Claim now button's label while a claim run is going on (the button is disabled). Keep it short."
+  },
+  "checkNowButton": {
+    "message": "Tjek nu",
+    "description": "The Claim now button's label while \"List only, don't claim\" is on: it checks every store and lists what's free, claiming nothing. Shares a row with the Auto-claim switch and doesn't wrap: keep it short."
+  },
+  "checkNowButtonBusy": {
+    "message": "Tjekker…",
+    "description": "The Check now button's label while a check is going on (the button is disabled), and the popup header's status then (\"47 games claimed   Checking…\"). Keep it short."
+  },
+  "listOnlySwitch": {
+    "message": "Kun liste, indløs ikke",
+    "description": "Settings: label of the on/off switch under Auto-claim. While it is on, checks list the stores' free games and claim nothing; the user claims each game from its card in the Free Games tab."
+  },
+  "notifyNewGamesSwitch": {
+    "message": "Giv besked om nye spil",
+    "description": "Settings: label of the on/off switch under \"List only, don't claim\". When it is on, the browser shows a desktop notification when a check finds a free game that no notification named before. Turning it on asks the browser for permission to show notifications."
+  },
+  "freeGamesPageLink": {
+    "message": "Se alle gratis spil",
+    "description": "Settings: small link next to the \"Notify about new games\" switch. It opens a web page, in English, that lists the games free right now on Epic Games, Steam, GOG, itch.io and other stores."
+  },
+  "notificationsRequestFailed": {
+    "message": "Browseren tillod ikke, at denne udvidelse viser notifikationer. Tillad dem i browserens udvidelsesindstillinger, og prøv igen.",
+    "description": "Settings, under the \"Notify about new games\" switch: shown when the browser refused to ask for, or grant, the permission to show notifications."
+  },
+  "newGamesNoticeTitle_one": {
+    "message": "$COUNT$ nyt gratis spil",
+    "description": "Desktop notification title: how many free games a check found that no notification named before. Its text lists the games, one per line. Form for counts your language treats as singular.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "newGamesNoticeTitle_other": {
+    "message": "$COUNT$ nye gratis spil",
+    "description": "Desktop notification title: how many free games a check found that no notification named before. Its text lists the games, one per line. Form for counts your language treats as all other counts.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "scheduleCheckLabel": {
+    "message": "Tjek",
+    "description": "Settings: label before the dropdown for how often the stores are checked. The row reads \"Check [Every day] at [Any time]\"; each label names the dropdown after it."
+  },
+  "scheduleAtLabel": {
+    "message": "kl.",
+    "description": "Settings: label before the time-of-day dropdown, shown only for \"Every day\". The row reads \"Check [Every day] at [Any time]\"."
+  },
+  "scheduleFrequencyTooltip": {
+    "message": "Tjekker også, så snart Epic's næste gratis spil er klar.",
+    "description": "Tooltip on the how-often dropdown, on every choice but \"On browser start\": besides the chosen schedule, the stores are checked when a new free Epic game becomes claimable. Keep Epic in English."
+  },
+  "scheduleHourTooltip": {
+    "message": "Dagens tjek venter på dette tidspunkt; hvis browseren er lukket, kører det, når du næste gang åbner den den dag.",
+    "description": "Tooltip on the time-of-day dropdown."
+  },
+  "scheduleAnyTime": {
+    "message": "Når som helst",
+    "description": "First option of the time-of-day dropdown: no set hour. The other options are clock times."
+  },
+  "frequencyBrowserStart": {
+    "message": "Ved browserstart",
+    "description": "Option of the how-often dropdown: check at the first browser start of each day."
+  },
+  "frequencyHourly": {
+    "message": "Hver time",
+    "description": "Option of the how-often dropdown."
+  },
+  "frequencyEvery6Hours": {
+    "message": "Hver 6. time",
+    "description": "Option of the how-often dropdown."
+  },
+  "frequencyEvery12Hours": {
+    "message": "Hver 12. time",
+    "description": "Option of the how-often dropdown."
+  },
+  "frequencyDaily": {
+    "message": "Hver dag",
+    "description": "Option of the how-often dropdown (the default)."
+  },
+  "storesLabel": {
+    "message": "Butikker",
+    "description": "Screen-reader name for the list of stores in Settings."
+  },
+  "loginLoggedIn": {
+    "message": "Logget ind",
+    "description": "Settings, at the right end of a store's row: the user is signed in to that store. Shares the row with the store name and doesn't wrap: keep it short."
+  },
+  "loginLoggedInTooltip": {
+    "message": "Logget ind ved den seneste kravkørsel",
+    "description": "Tooltip on \"Logged in\"."
+  },
+  "loginLogIn": {
+    "message": "Log ind",
+    "description": "Settings, at the right end of a store's row: link to the store's sign-in page. Shares the row with the store name and doesn't wrap: keep it short."
+  },
+  "signedOutNotice": {
+    "message": "$STORE$: ikke logget ind.",
+    "description": "Popup, above the tabs: shown for each store that is switched on while the extension found it signed out. $STORE$ is the store's name (Epic Games, Steam, GOG, IndieGala, Prime Gaming). A \"Log in\" link follows it, and both must fit on one line: keep it as short as the English.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "epicSignOutHint": {
+    "message": "Epic logger dig konstant ud. Sæt flueben i \"Husk mig\", når du indtaster din adgangskode.",
+    "description": "Popup, above the tabs, under Epic's \"not logged in\" line: shown once Epic was found signed out, after being signed in, on two different days within 14 days. \"Remember me\" is the checkbox Epic's sign-in page shows next to the password; use the name Epic gives it in your language if you know it. A \"Why?\" link to the website's FAQ follows."
+  },
+  "epicSignOutHintLink": {
+    "message": "Hvorfor?",
+    "description": "Popup, after the Epic sign-out hint: link to the website's FAQ answer on why Epic keeps signing the user out. Keep it short."
+  },
+  "loginSignedOutTooltip": {
+    "message": "Ikke logget ind ved den seneste kravkørsel, så gratis spil kan ikke kræves. Klik for at logge ind.",
+    "description": "Tooltip on \"Log in\" when the last check found the user signed out."
+  },
+  "loginUncheckedTooltip": {
+    "message": "Endnu ikke kontrolleret. Klik for at logge ind.",
+    "description": "Tooltip on \"Log in\" before any check has run."
+  },
+  "primeNoMembership": {
+    "message": "Ingen Prime",
+    "description": "Settings, at the right end of the Prime Gaming row, in place of \"Logged in\": the Amazon account has no Prime membership. Prime is Amazon's product name. Doesn't wrap: keep it short."
+  },
+  "primeNoMembershipTooltip": {
+    "message": "Logget ind, men denne Amazon-konto har ikke Prime-medlemskab, så Prime Gaming-tilbud kan ikke kræves.",
+    "description": "Tooltip on \"No Prime\"."
+  },
+  "healthNetwork": {
+    "message": "Kan ikke nå butik",
+    "description": "Settings: warning after a ⚠ sign on a store's row: the store didn't answer. Shares the row with the store name and \"Logged in\" and doesn't wrap: keep it short."
+  },
+  "healthChanged": {
+    "message": "Butikken er ændret",
+    "description": "Settings: warning after a ⚠ sign on a store's row: the store's site changed and the extension needs an update. Links to the issue tracker. Doesn't wrap: keep it short."
+  },
+  "healthCaptcha": {
+    "message": "Kræver captcha",
+    "description": "Settings: warning after a ⚠ sign on a store's row: a claim is waiting for the user to solve a captcha. Doesn't wrap: keep it short."
+  },
+  "healthAction": {
+    "message": "Kræver handling",
+    "description": "Settings: warning after a ⚠ sign on a store's row: a claim is waiting for the user to do something on the store's page (confirm their age, pass a security check). Also put before the page's title in its browser tab (as \"⚠ Needs you: <title>\"). Doesn't wrap: keep it short."
+  },
+  "healthUnfinished": {
+    "message": "Krav ikke færdigt",
+    "description": "Settings: warning after a ⚠ sign on a store's row: a claim didn't get to the end (it is retried). Doesn't wrap: keep it short."
+  },
+  "healthTooltip": {
+    "message": "$DETAIL$ ($TIME$)",
+    "description": "Tooltip on a store's warning: what went wrong, then when.",
+    "placeholders": {
+      "detail": {
+        "content": "$1",
+        "example": "Epic's checkout didn't finish; it's retried tomorrow"
+      },
+      "time": {
+        "content": "$2",
+        "example": "11/14/2026, 9:30:00 AM"
+      }
+    }
+  },
+  "healthOpenDetails": {
+    "message": "Vis, hvad der er galt",
+    "description": "Tooltip on a store's warning button, which opens an explanation of the problem."
+  },
+  "healthNetworkHelp": {
+    "message": "Udvidelsen kunne ikke oprette forbindelse til $STORE$ trods gentagne forsøg. Dette løser ofte sig selv. Hvis det fortsætter, skal du kontrollere, om $STORE$ kan åbnes i denne browser, og om en VPN, DNS-filter eller annonceblokering blokerer det.",
+    "description": "Explanation of the \"Can't reach store\" warning, with what the user can try. $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthChangedHelp": {
+    "message": "$STORE$ svarede på en måde, som udvidelsen ikke genkender, så butikken er sandsynligvis blevet ændret. Udvidelsen skal opdateres: rapportér det.",
+    "description": "Explanation of the \"Store changed\" warning. $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthCaptchaHelp": {
+    "message": "$STORE$ vil have en captcha løst i den åbne fane. Løs den dér, så bliver kravet gennemført automatisk.",
+    "description": "Explanation of the \"Needs captcha\" warning. $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthActionHelp": {
+    "message": "$STORE$ vil have dig til at gøre noget på et spilside først, f.eks. bekræfte din alder eller gennemføre en sikkerhedskontrol. Gør det i den åbne fane, så bliver kravet gennemført automatisk, eller tryk på \"Prøv igen\", når du har gjort det.",
+    "description": "Explanation of the \"Needs you\" warning. \"Try again\" is the dialog's button (healthRetry). $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthUnfinishedHelp": {
+    "message": "Et krav på $STORE$ stoppede, før spillet blev føjet til biblioteket. Tryk på Prøv igen, eller det forsøges igen ved næste kørsel.",
+    "description": "Explanation of the \"Claim unfinished\" warning. $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthFabUnfinishedHelp": {
+    "message": "Et krav på $STORE$ stoppede, før spillet blev føjet til biblioteket. Tryk på \"Kræv nu\", eller det forsøges igen ved næste kørsel.",
+    "description": "Explanation of the \"Claim unfinished\" warning of Fab and Prime Gaming: a claim stopped before the asset or game was added. The dialog has no Try again for them, so it names \"Claim now\", the main button in Settings (claimNowButton): quote it exactly as that key reads in your language. $STORE$ is the store's name (Fab or Prime Gaming).",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthActionHelpListOnly": {
+    "message": "$STORE$ vil have dig til at gøre noget på et spilside først, f.eks. bekræfte din alder eller gennemføre en sikkerhedskontrol. Gør det i den åbne fane, så bliver kravet gennemført automatisk, eller tryk på Kræv på spillets kort, når du har gjort det.",
+    "description": "Explanation of the \"Needs you\" warning while \"List only, don't claim\" is on; the dialog has no Try again then. \"Claim\" is the button on the game's card in the Free Games tab (gameClaimButton). $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthUnfinishedHelpListOnly": {
+    "message": "Et krav på $STORE$ stoppede, før spillet blev føjet til biblioteket. Tryk på Kræv på spillets kort for at prøve igen.",
+    "description": "Explanation of the \"Claim unfinished\" warning while \"List only, don't claim\" is on; the dialog has no Try again then, and no check claims the game later. \"Claim\" is the button on the game's card in the Free Games tab (gameClaimButton). $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "reportProblem": {
+    "message": "Rapportér dette problem",
+    "description": "Button in a store warning's explanation: opens a GitHub issue prefilled with diagnostics."
+  },
+  "reportProblemFooter": {
+    "message": "Rapportér et problem",
+    "description": "Link at the bottom of the popup: opens a GitHub issue prefilled with diagnostics."
+  },
+  "dialogClose": {
+    "message": "Luk",
+    "description": "Name of the × button beside the title of a store warning's explanation, which closes it. Screen readers read it, and it shows on hover."
+  },
+  "healthEpicGetButtonMissing": {
+    "message": "Kunne ikke finde knappen \"Hent\" på en gratis spilside",
+    "description": "Tooltip on Epic's \"Store changed\" warning: what went wrong. \"Get\" is the label of Epic's own button; use the label Epic's store shows in your language."
+  },
+  "healthEpicCheckoutUnfinished": {
+    "message": "Epics betalingsside blev ikke færdig; den forsøges igen i morgen",
+    "description": "Tooltip on Epic's \"Claim unfinished\" warning: what went wrong."
+  },
+  "healthNotFree": {
+    "message": "Ikke gratis for dig",
+    "description": "Settings: warning after a ⚠ sign on a store's row: a game the extension listed as free costs something for this account at the store's checkout, so nothing was bought. Doesn't wrap: keep it short."
+  },
+  "healthNotFreeHelp": {
+    "message": "Betalingssiden på $STORE$ viste en pris for et spil, som udvidelsen havde opført som gratis, så udvidelsen placerede ingen ordre. Den forsøger spillet igen senere.",
+    "description": "Explanation of the \"Not free for you\" warning. $STORE$ is the store's name.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "Epic Games"
+      }
+    }
+  },
+  "healthEpicNotFree": {
+    "message": "Epics betalingsside viste en pris, så der blev ikke placeret nogen ordre",
+    "description": "Tooltip on Epic's \"Not free for you\" warning: what went wrong."
+  },
+  "healthEpicOrderUnchecked": {
+    "message": "Udvidelsen kunne ikke kontrollere prisen på Epics betalingsside, så der blev ikke placeret nogen ordre; den forsøges igen i morgen",
+    "description": "Tooltip on Epic's \"Store changed\" warning: the checkout's total could not be read, so the extension didn't place the order."
+  },
+  "healthEpicCaptcha": {
+    "message": "Epic vil have en captcha løst i den åbne fane for at færdiggøre et krav",
+    "description": "Tooltip on Epic's \"Needs captcha\" warning: what the user has to do."
+  },
+  "healthEpicGate": {
+    "message": "Epic beder dig om at bekræfte noget på et spilside, f.eks. din fødselsdato",
+    "description": "Tooltip on Epic's \"Needs you\" warning: what Epic asked for."
+  },
+  "healthEpicSecurityCheck": {
+    "message": "Epic viste en sikkerhedskontrol (\"Bekræft, at du er menneske\") i stedet for et spilside",
+    "description": "Tooltip on Epic's \"Needs you\" warning: what Epic showed. \"Verify you are human\" is the check's own wording; use the usual wording in your language."
+  },
+  "healthFabSecurityCheck": {
+    "message": "Fab-browserkontrollen blev ikke færdig.",
+    "description": "Detail line in Fab's \"Needs you\" dialog, under its explanation (healthFabActionHelp, which gives the steps): Fab's browser check (Cloudflare's \"Just a moment...\") did not pass in the extension's fab.com tab. A short fact, no steps. Keep Fab as it is."
+  },
+  "healthFabActionHelp": {
+    "message": "Fab kontrollerer nogle browsere, før det svarer. Åbn fab.com i en fane, lad kontrollen blive færdig, og tryk derefter på \"Kræv nu\".",
+    "description": "Explanation in Fab's \"Needs you\" dialog: Fab showed its browser check (Cloudflare's \"Just a moment...\") to the extension and it did not pass. The extension's fab.com tab is already closed and this dialog has no Try again. \"Claim now\" is the main button in Settings (claimNowButton): quote it exactly as that key reads in your language. Keep Fab and fab.com as they are."
+  },
+  "healthFabActionHelpListOnly": {
+    "message": "Fab kontrollerer nogle browsere, før det svarer. Åbn fab.com i en fane, lad kontrollen blive færdig, og tryk derefter på \"Kontroller nu\".",
+    "description": "The same explanation as healthFabActionHelp, while \"List only, don't claim\" is on. \"Check now\" is then the main button in Settings (checkNowButton): quote it exactly as that key reads in your language. Keep Fab and fab.com as they are."
+  },
+  "healthPrimeLinkAccount": {
+    "message": "Denne butikskonto er endnu ikke knyttet til Amazon.",
+    "description": "Detail line in Prime Gaming's \"Needs you\" dialog: the game goes to another store (Epic Games, for example), and the user's account there is not linked to their Amazon account. The store's name follows in brackets or after it. A short fact, no steps. Keep Amazon as it is."
+  },
+  "healthPrimeLinkHelp": {
+    "message": "Amazon vil have spillets butikskonto knyttet først. Åbn spillets side på Amazon, og knyt kontoen dér, og tryk derefter på \"Kræv nu\".",
+    "description": "Explanation in Prime Gaming's \"Needs you\" dialog, above a button \"Open\" (gameOpenButton) that opens the game's page on Amazon: Amazon gives this game out through another store and first wants that store's account linked. \"Claim now\" is the main button in Settings (claimNowButton): quote it exactly as that key reads in your language. Keep Amazon as it is."
+  },
+  "healthFabTerms": {
+    "message": "Fab-licensaftalen er endnu ikke accepteret.",
+    "description": "Detail line in Fab's \"Needs you\" dialog, under its explanation (healthFabTermsHelp, which gives the steps): the user's Fab account has not accepted Fab's license agreement, which Fab asks for before a first claim. A short fact, no steps. Keep Fab as it is."
+  },
+  "healthFabTermsHelp": {
+    "message": "Fab vil have dig til at acceptere sin licensaftale først. På fab.com skal du føje ét gratis aktiv til dit bibliotek, acceptere den aftale, Fab viser, og derefter trykke på \"Kræv nu\".",
+    "description": "Explanation in Fab's \"Needs you\" dialog when the account has not accepted Fab's license agreement: the extension claims nothing until the user accepts it on fab.com (Fab shows it when you add a free asset to your library). \"Claim now\" is the main button in Settings (claimNowButton): quote it exactly as that key reads in your language. Use your catalog's word for an asset (as in fabAssets). Keep Fab and fab.com as they are."
+  },
+  "healthFabTermsHelpListOnly": {
+    "message": "Fab vil have dig til at acceptere sin licensaftale først. På fab.com skal du føje ét gratis aktiv til dit bibliotek, acceptere den aftale, Fab viser, og derefter trykke på Kræv på aktivets kort.",
+    "description": "The same explanation as healthFabTermsHelp, while \"List only, don't claim\" is on: then the Claim button on the asset's card in Free Games claims it. Write Claim as the card's button reads in your language, as healthUnfinishedHelpListOnly does. Keep Fab and fab.com as they are."
+  },
+  "healthOpenFab": {
+    "message": "Åbn fab.com",
+    "description": "Main button in the dialog of Fab's license agreement warning (beside Dismiss): opens Fab's free assets page, where the user adds one and accepts the agreement. Keep fab.com as it is; short, it shares a row with Dismiss."
+  },
+  "steamMinRatingLabel": {
+    "message": "Min. vurdering",
+    "description": "Settings, in Skip games: label before the dropdown for the lowest review score a free Steam game needs to be claimed."
+  },
+  "steamMinRatingTooltip": {
+    "message": "Spring gratis Steam-spil over, hvis anmeldelserne er mindre positive end dette.",
+    "description": "Tooltip on the Min. rating dropdown."
+  },
+  "steamMinRatingAny": {
+    "message": "Enhver",
+    "description": "First option of the Min. rating dropdown: claim every free Steam game, whatever its reviews."
+  },
+  "steamMinRatingOption": {
+    "message": "$PERCENT$%+ ($RATING$)",
+    "description": "Option of the Min. rating dropdown: this share of positive reviews or more, then Steam's name for that score in brackets.",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "80"
+      },
+      "rating": {
+        "content": "$2",
+        "example": "Very Positive"
+      }
+    }
+  },
+  "steamMinRatingCustom": {
+    "message": "$PERCENT$%+ (tilpasset)",
+    "description": "Option of the Min. rating dropdown for a value an older version stored that matches none of the presets.",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "73"
+      }
+    }
+  },
+  "steamRatingVeryPositive": {
+    "message": "Meget positiv",
+    "description": "Steam's name for a review score, in the Min. rating dropdown. Use the wording Steam's store shows in your language."
+  },
+  "steamRatingMostlyPositive": {
+    "message": "Overvejende positiv",
+    "description": "Steam's name for a review score, in the Min. rating dropdown. Use the wording Steam's store shows in your language."
+  },
+  "steamRatingMixed": {
+    "message": "Blandet",
+    "description": "Steam's name for a review score, in the Min. rating dropdown. Use the wording Steam's store shows in your language."
+  },
+  "steamRatingMostlyNegative": {
+    "message": "Overvejende negativ",
+    "description": "Steam's name for a review score, in the Min. rating dropdown. Use the wording Steam's store shows in your language."
+  },
+  "epicSales": {
+    "message": "Salg med 100 % rabat",
+    "description": "Settings, under Epic Games: checkbox to also claim games a publisher has put on sale at 100% off for a limited time (beyond Epic's weekly free games). Kept short: \"limited-time\" is left out."
+  },
+  "epicAndroid": {
+    "message": "Android-spil",
+    "description": "Settings, under Epic Games: checkbox to also claim Epic's weekly free Android games. Keep the name Android. \"Free\" is left out: everything under Epic Games is free."
+  },
+  "epicIos": {
+    "message": "iOS-spil (kun EU)",
+    "description": "Settings, under Epic Games: checkbox to also claim Epic's weekly free iPhone and iPad games. Epic sells iOS games in the EU only, hence the note; use the usual short name for the EU. Keep the name iOS; \"free\" is left out: everything under Epic Games is free."
+  },
+  "fabAssets": {
+    "message": "Fab-assets",
+    "description": "Settings, under Epic Games: checkbox to also list and claim the limited-time free assets on Fab (3D models, textures, sound and similar content for game developers). Keep the name Fab untranslated."
+  },
+  "fabLicense": {
+    "message": "Licens",
+    "description": "Settings, under the Fab assets checkbox: label of the dropdown that picks which Fab license to claim a free asset under. Use Fab's own word for it on the site."
+  },
+  "fabLicenseProfessional": {
+    "message": "Professionel",
+    "description": "Settings: option of the Fab license dropdown, for commercial use. Use Fab's own name for this license in the language; keep English if Fab shows it in English."
+  },
+  "fabLicensePersonal": {
+    "message": "Personlig",
+    "description": "Settings: option of the Fab license dropdown, for personal and non-commercial use. Use Fab's own name for this license in the language; keep English if Fab shows it in English."
+  },
+  "accessRequestFailed": {
+    "message": "Browseren tillod ikke denne udvidelse at bruge $SITE$. Tillad udvidelsen på dette websted i browserens udvidelsesindstillinger, og prøv igen.",
+    "description": "Settings, under a store: shown when the browser refused to grant this extension a site it needs (e.g. the user limited the extension's site access). $SITE$ is the site's host name.",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "store.epicgames.com"
+      }
+    }
+  },
+  "captchaNotice": {
+    "message": "Free Game Claimer: løs captchaen, så bliver kravet fuldført automatisk.",
+    "description": "Banner shown on Epic's page while a captcha waits for the user. Keep \"Free Game Claimer\" in English."
+  },
+  "epicActionNotice": {
+    "message": "Free Game Claimer: gør det, denne side beder om, så bliver kravet fuldført automatisk.",
+    "description": "Banner shown on Epic's page while an age check or a security check waits for the user. Keep \"Free Game Claimer\" in English."
+  },
+  "epicTurnNotice": {
+    "message": "Free Game Claimer: kravet fortsætter automatisk. Du behøver ikke klikke på noget.",
+    "description": "Banner shown on Epic's page after the user passed an age check, while the claim waits a few seconds to a few minutes for the extension's previous Epic claim. Tells the user not to click the page's Get button themselves. Keep \"Free Game Claimer\" in English."
+  },
+  "captchaTabTitle": {
+    "message": "Captcha",
+    "description": "Put before the page's title in its browser tab while a captcha waits (as \"⚠ Captcha: <title>\"): the usual word for a captcha. Keep it short."
+  },
+  "healthReportIfRepeats": {
+    "message": "Sker det igen?",
+    "description": "Dialog of a warning that offers Try again (such as \"Claim unfinished\"), small line under the buttons, followed by a link-style button (healthReportIt) that opens a problem report. Short question, up to about 25 characters."
+  },
+  "healthReportIt": {
+    "message": "Rapporter det",
+    "description": "Link-style button after \"Keeps happening?\" in a warning's dialog that offers Try again: opens a prefilled problem report. One or two words."
+  },
+  "healthRetry": {
+    "message": "Prøv igen",
+    "description": "Button in the dialog of the \"Needs captcha\", \"Needs you\" and \"Claim unfinished\" warnings: claims Epic's free games again right away."
+  },
+  "healthDismiss": {
+    "message": "Afvis",
+    "description": "Button in a store warning's dialog that hides the warning until the problem happens again."
+  },
+  "indieGalaWheel": {
+    "message": "Lykkehjulet",
+    "description": "Settings, under IndieGala: checkbox to spin IndieGala's daily prize wheel. Use the name IndieGala's site gives it in your language, if it has one."
+  },
+  "indieGalaLastPrize": {
+    "message": "Sidste præmie: $PRIZE$ ($DATE$)",
+    "description": "Settings, under IndieGala: what the last wheel spin won, and when. The prize text comes from IndieGala's page.",
+    "placeholders": {
+      "prize": {
+        "content": "$1",
+        "example": "50 Galasilver"
+      },
+      "date": {
+        "content": "$2",
+        "example": "11/14/2026"
+      }
+    }
+  },
+  "indieGalaSteamKeyActivated": {
+    "message": "Steam-nøgle aktiveret: $GAME$ ($DATE$)",
+    "description": "Settings, under IndieGala: a Steam key won on the wheel was activated on the user's Steam account.",
+    "placeholders": {
+      "game": {
+        "content": "$1",
+        "example": "Some Game"
+      },
+      "date": {
+        "content": "$2",
+        "example": "11/14/2026"
+      }
+    }
+  },
+  "indieGalaSteamKeyOwned": {
+    "message": "Steam-nøgle allerede ejet: $GAME$ ($DATE$)",
+    "description": "Settings, under IndieGala: a Steam key won on the wheel was for a game already on the user's Steam account.",
+    "placeholders": {
+      "game": {
+        "content": "$1",
+        "example": "Some Game"
+      },
+      "date": {
+        "content": "$2",
+        "example": "11/14/2026"
+      }
+    }
+  },
+  "primeRegionalAccess": {
+    "message": "Amazon sender dig til $HOST$. $BUTTON$, så Prime Gaming-spil kan kræves der.",
+    "description": "Settings, under Prime Gaming: Amazon sends this user to their country's Prime Gaming site, which the extension needs permission for. $BUTTON$ is a button labelled with primeRegionalAccessButton: put it where the sentence needs it.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "luna.amazon.de"
+      },
+      "button": {
+        "content": "$2",
+        "example": "Allow access"
+      }
+    }
+  },
+  "primeRegionalAccessButton": {
+    "message": "Tillad adgang",
+    "description": "Button inside the primeRegionalAccess sentence: asks the browser for permission to the country's Prime Gaming site."
+  },
+  "primeClaimOffersFor": {
+    "message": "Krav tilbud for:",
+    "description": "Settings, under Prime Gaming: heading of the checkboxes for the stores a Prime Gaming offer can go to (Amazon Games, Epic, GOG, Microsoft Store, Legacy Games)."
+  },
+  "primePickAtLeastOne": {
+    "message": "Vælg mindst ét, ellers kræves der intet.",
+    "description": "Warning under those checkboxes while all of them are off."
+  },
+  "legacyEmailLabel": {
+    "message": "Legacy Games-e-mail",
+    "description": "Settings, under Prime Gaming: label of an email field. Legacy Games is a store: keep its name in English."
+  },
+  "legacyEmailPlaceholder": {
+    "message": "du@example.com",
+    "description": "Example address shown in the empty Legacy Games email field."
+  },
+  "legacyEmailInvalid": {
+    "message": "Ikke en gyldig e-mail: koder udfyldes for dig, så du kan færdiggøre dem.",
+    "description": "Under the Legacy Games email field while its text isn't an email address."
+  },
+  "legacyEmailHint": {
+    "message": "Koder sendes til denne e-mail (ingen nyhedsbrev). Lad feltet stå tomt for selv at færdiggøre hver enkelt.",
+    "description": "Settings: info tip next to the Legacy Games email field, shown on hover or tap: what the address is used for."
+  },
+  "gamesEmpty": {
+    "message": "Ingen gratis spil lige nu.",
+    "description": "Free Games tab, when no store has a free game."
+  },
+  "gamesFilterEmpty": {
+    "message": "Ingen spil matcher dette filter.",
+    "description": "Free Games tab, when the store filter hides every game."
+  },
+  "platformFilterLabel": {
+    "message": "Filtrer efter platform",
+    "description": "Screen-reader name for the row of store buttons that filter the Free Games tab."
+  },
+  "comingNextTitle": {
+    "message": "Kommende ($COUNT$)",
+    "description": "Free Games tab: heading of the section under the current games that lists games becoming free soon. $COUNT$ is how many, shown in brackets.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "gameHideButton": {
+    "message": "Skjul",
+    "description": "Name of the crossed-out eye button on a game's card in the Free Games tab and on a row in the Claimed tab, shown on hover and read by screen readers: moves that one game into the Hidden section (hiddenTitle). It is still claimed. One short word."
+  },
+  "gameUnhideButton": {
+    "message": "Vis igen",
+    "description": "Name of the eye button on a game in the Hidden section (hiddenTitle) of the Free Games and Claimed tabs, shown on hover and read by screen readers: moves that one game back to the list. Hiding never changed whether it is claimed. Keep it short."
+  },
+  "hiddenTitle": {
+    "message": "Skjulte ($COUNT$)",
+    "description": "Heading of the folded section at the bottom of the Free Games and Claimed tabs that lists the games the user hid. $COUNT$ is how many, shown in brackets as in comingNextTitle.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "hiddenTip": {
+    "message": "Skjulte spil bliver stadig krævet.",
+    "description": "Info tip next to the Hidden heading (hiddenTitle) on the Free Games and Claimed tabs, shown on hover or tap. Hiding only changes the popup list: the game is still claimed, counted and exported."
+  },
+  "gameClaimedPrime": {
+    "message": "Krævet",
+    "description": "On a Prime Gaming game in the Free Games tab, in its meta line: Amazon counts it as claimed (a code may still need redeeming)."
+  },
+  "gameInLibrary": {
+    "message": "I biblioteket",
+    "description": "On a game in the Free Games tab, where its Claim button would be: the game is already on the user's account."
+  },
+  "gameOpenButton": {
+    "message": "Åbn",
+    "description": "Button on a game's card in the Free Games tab while \"List only, don't claim\" is on, above Claim: opens the game's store page, for users who claim it there themselves. Keep it short."
+  },
+  "gameClaimButton": {
+    "message": "Krav",
+    "description": "Button on a game's card in the Free Games tab, on a game not yet on the account from a store the extension can claim from: claims that one game now. Keep it short."
+  },
+  "gameClaimStarted": {
+    "message": "Startet",
+    "description": "The card's Claim button once clicked (it is disabled then): the claim runs in a background tab, and the card says \"In library\" once the store confirms it. Keep it short."
+  },
+  "gameFreeUntil": {
+    "message": "Gratis indtil $DATE$",
+    "description": "On a game in the Free Games tab: the last day it is free.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "Nov 13"
+      }
+    }
+  },
+  "gameFreeFrom": {
+    "message": "Fra $DATE$",
+    "description": "On an upcoming game in the Free Games tab whose end date isn't known: the day it becomes free.",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "Nov 13"
+      }
+    }
+  },
+  "gameDateRange": {
+    "message": "$START$ – $END$",
+    "description": "On an upcoming game in the Free Games tab: the days it is free, first to last.",
+    "placeholders": {
+      "start": {
+        "content": "$1",
+        "example": "Nov 13"
+      },
+      "end": {
+        "content": "$2",
+        "example": "Nov 20"
+      }
+    }
+  },
+  "pendingTitle": {
+    "message": "Kræver manuel indløsning",
+    "description": "Free Games tab: heading of the list of codes and keys the extension couldn't redeem by itself."
+  },
+  "pendingStore": {
+    "message": "($STORE$)",
+    "description": "In that list, after a game's title: the store the code is for.",
+    "placeholders": {
+      "store": {
+        "content": "$1",
+        "example": "GOG"
+      }
+    }
+  },
+  "pendingCopy": {
+    "message": "Kopiér",
+    "description": "Small button next to a code that copies it. Shares the row with the code and two other buttons: keep it short."
+  },
+  "pendingCopied": {
+    "message": "Kopieret",
+    "description": "The Copy button's label for a moment after it copied. Keep it short."
+  },
+  "pendingActivate": {
+    "message": "Aktivér",
+    "description": "Small link next to a Steam key: opens Steam's activation page. Shares the row: keep it short."
+  },
+  "pendingTryAgain": {
+    "message": "Prøv igen",
+    "description": "Small link next to a code: opens the store's redeem page to try again. Shares the row: keep it short."
+  },
+  "pendingDismiss": {
+    "message": "Afvis",
+    "description": "Screen-reader name of the × button that removes an entry from the list."
+  },
+  "pendingReasonSteamInvalid": {
+    "message": "Steam siger, at nøglen ikke er gyldig",
+    "description": "In the Needs manual redeem list, under a Steam key: why Steam didn't activate it."
+  },
+  "pendingReasonSteamUsed": {
+    "message": "Steam siger, at en anden konto allerede har brugt denne nøgle",
+    "description": "In the Needs manual redeem list, under a Steam key: why Steam didn't activate it."
+  },
+  "pendingReasonSteamRateLimited": {
+    "message": "Steam vil have en pause efter for mange aktiveringer; prøv igen senere",
+    "description": "In the Needs manual redeem list, under a Steam key: why Steam didn't activate it."
+  },
+  "pendingReasonSteamRegion": {
+    "message": "Steam siger, at dette spil ikke sælges i dit land",
+    "description": "In the Needs manual redeem list, under a Steam key: why Steam didn't activate it."
+  },
+  "pendingReasonSteamNeedsBaseGame": {
+    "message": "Steam siger, at dette kræver et andet spil først",
+    "description": "In the Needs manual redeem list, under a Steam key: Steam wants the base game on the account first (the key is for a DLC)."
+  },
+  "pendingReasonSteamSignedOut": {
+    "message": "Log ind på Steam, og aktivér den derefter",
+    "description": "In the Needs manual redeem list, under a Steam key: the user wasn't signed in to Steam. Next to it is an Activate link."
+  },
+  "pendingReasonSteamFailed": {
+    "message": "Steam aktiverede den ikke",
+    "description": "In the Needs manual redeem list, under a Steam key: Steam refused for another reason, or didn't answer."
+  },
+  "pendingReasonSteamUnfinished": {
+    "message": "Aktivering på Steam blev ikke færdig",
+    "description": "In the Needs manual redeem list, under a Steam key: the Steam page that activates it closed before it reported back."
+  },
+  "pendingReasonGiftNotShown": {
+    "message": "Vundet på hjulet; gaven er ikke dukket op i G. Giveaway endnu",
+    "description": "In the Needs manual redeem list: a Steam key won on IndieGala's wheel isn't in the user's IndieGala library yet. \"G. Giveaway\" is the name of a tab in that library: keep it as IndieGala shows it."
+  },
+  "pendingReasonGiftNoKey": {
+    "message": "Gavesiden viste ingen nøgle",
+    "description": "In the Needs manual redeem list: the IndieGala page with a won prize showed no key."
+  },
+  "pendingReasonNotSteamKey": {
+    "message": "Ikke en Steam-nøgle; indløs den dér, hvor IndieGala angiver",
+    "description": "In the Needs manual redeem list, under a key won on IndieGala that is for another store."
+  },
+  "pendingReasonKeyNotShown": {
+    "message": "IndieGala viste ikke nøglen",
+    "description": "In the Needs manual redeem list: IndieGala's page didn't show a won key."
+  },
+  "pendingIndieGalaKeyNotRead": {
+    "message": "Nøglen blev ikke læst; den findes på IndieGala.",
+    "description": "In the list, in place of a key the extension couldn't read: it is still on IndieGala's page."
+  },
+  "pendingOpenOnIndieGala": {
+    "message": "Åbn på IndieGala",
+    "description": "Small link that opens that IndieGala page. Shares the row: keep it short."
+  },
+  "pendingAmazonCodeNotRead": {
+    "message": "Koden blev ikke læst; den findes på Amazons side.",
+    "description": "In the list, in place of a code the extension couldn't read: it is still on Amazon's page."
+  },
+  "pendingOpenOnAmazon": {
+    "message": "Åbn på Amazon",
+    "description": "Small link that opens that Amazon page. Shares the row: keep it short."
+  },
+  "reviewPromptTitle": {
+    "message": "Synes du om Free Game Claimer?",
+    "description": "Heading of a card above the tabs that asks for a store rating. Keep \"Free Game Claimer\" in English."
+  },
+  "reviewPromptBody_one": {
+    "message": "Den har hentet $COUNT$ spil til dig. En hurtig vurdering hjælper andre spillere med at finde den.",
+    "description": "Text of the rating card. \"It\" is the extension. Form for counts your language treats as singular.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "reviewPromptBody_other": {
+    "message": "Den har hentet $COUNT$ spil til dig. En hurtig vurdering hjælper andre spillere med at finde den.",
+    "description": "Text of the rating card. \"It\" is the extension. Form for all other counts.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "reviewPromptRate": {
+    "message": "Bedøm den",
+    "description": "Button on the rating card that opens the store's review page. Shares a row with two other actions."
+  },
+  "promptNotNow": {
+    "message": "Ikke nu",
+    "description": "Button on the rating card and on the donate card that hides the card."
+  },
+  "reviewPromptReport": {
+    "message": "Virker det ikke? Rapporter det",
+    "description": "Link at the end of the rating card's button row; opens the issue tracker. Shares the row with two buttons and doesn't wrap: keep it short."
+  },
+  "sponsorCardTitle_one": {
+    "message": "Den har hentet $COUNT$ spil til dig",
+    "description": "Heading of a thank-you card that asks for a donation, shown after 10 or more claims. \"It\" is the extension; the number is in bold. Form for counts your language treats as singular.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "sponsorCardTitle_other": {
+    "message": "Den har hentet $COUNT$ spil til dig",
+    "description": "Heading of a thank-you card that asks for a donation, shown after 10 or more claims. \"It\" is the extension; the number is in bold. Form for all other counts.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "20"
+      }
+    }
+  },
+  "sponsorCardBody": {
+    "message": "Gratis og bygget i min fritid. Donationer holder den i gang, når butikkerne ændrer sig. Donner én gang eller månedligt.",
+    "description": "Text of the donation card. \"my\" is the developer; \"it\" is the extension."
+  },
+  "sponsorCardButton": {
+    "message": "Donér",
+    "description": "Main button of the donation card, after a heart; opens the website's donate page. Doesn't wrap: keep it short."
+  },
+  "footerContact": {
+    "message": "Kontakt",
+    "description": "Link at the bottom of the popup, after GitHub and Report a problem."
+  },
+  "badgeUpdated": {
+    "message": "Ny",
+    "description": "Text on the toolbar button's badge after the extension updates. At most 4 characters: the badge cuts off the rest."
+  },
+  "whatsNewTitle": {
+    "message": "Hvad er nyt i $VERSION$",
+    "description": "Title of the \"What's new\" card shown once at the top of the popup after an update. $VERSION$ is the release, like 4.0.",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "4.0"
+      }
+    }
+  },
+  "whatsNewFabAssets": {
+    "message": "Hent gratis aktiver fra Fab: slå \"$SETTING$\" til under Epic Games.",
+    "description": "What's new card, first point: the extension can claim the limited-time free assets on Fab, Epic's asset store. $SETTING$ is the switch's name (fabAssets); keep the quotation marks around it.",
+    "placeholders": {
+      "setting": {
+        "content": "$1",
+        "example": "Fab assets"
+      }
+    }
+  },
+  "whatsNewHideGames": {
+    "message": "Skjul spil, du ikke vil se. De bliver stadig hentet.",
+    "description": "What's new card, second point: every game has a Hide button (gameHideButton). Hiding only takes it off the list; the extension still claims it. Short sentences."
+  },
+  "whatsNewDismiss": {
+    "message": "Afvis en butikskadvarsel, når du har læst den.",
+    "description": "What's new card, third point: a store's warning has a Dismiss button (healthDismiss). One short sentence."
+  },
+  "whatsNewGotIt": {
+    "message": "Forstået",
+    "description": "Button on the What's new card that hides it for good."
+  },
+  "whatsNewReadMore": {
+    "message": "Læs mere",
+    "description": "Link on the What's new card to the release notes on the website. Shares a row with the button: keep it short."
+  },
+  "welcomeTitle": {
+    "message": "Sådan virker Free Game Claimer",
+    "description": "Title of the welcome card at the top of the popup, shown to fresh installs."
+  },
+  "welcomeText": {
+    "message": "Den henter gratis spil via de butikskonti, du er logget ind på i denne browser. Hvis du allerede er logget ind, er der ikke noget at gøre.",
+    "description": "Body of the welcome card: explains that claiming uses the store accounts already signed in in this browser."
+  },
+  "welcomeFirstClaimAt": {
+    "message": "Første hentning kl. $TIME$",
+    "description": "Status line on the welcome card: the first claim runs today at this time. $TIME$ is a clock time.",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10:30"
+      }
+    }
+  },
+  "welcomeFirstClaimTomorrow": {
+    "message": "Første hentning i morgen kl. $TIME$",
+    "description": "Status line on the welcome card: the first claim runs tomorrow at this time. $TIME$ is a clock time.",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10:30"
+      }
+    }
+  },
+  "welcomeFirstClaimSoon": {
+    "message": "Første hentning starter om et øjeblik",
+    "description": "Status line on the welcome card: the first claim's time has come and it starts any moment."
+  },
+  "welcomeFirstClaimRunning": {
+    "message": "Første hentning kører…",
+    "description": "Status line on the welcome card while a claiming run is going."
+  },
+  "welcomeAutoClaimOff": {
+    "message": "Automatisk hentning er slået fra: tryk på Hent nu for at hente.",
+    "description": "Status line on the welcome card when the Auto-claim switch is off. Names the Claim now button."
+  },
+  "welcomeGotIt": {
+    "message": "Forstået",
+    "description": "Button on the welcome card that dismisses it."
+  },
+  "welcomeHowItWorks": {
+    "message": "Sådan virker det",
+    "description": "Link on the welcome card to the setup page on the website. Shares a row with the buttons: keep it short."
+  },
+  "skipRulesTitle": {
+    "message": "Spring spil over",
+    "description": "Settings: title of a folded group of rules that keep a free game from being claimed automatically."
+  },
+  "skipRulesTip": {
+    "message": "Gratis Steam-spil, der matcher det, du vælger her, bliver ikke hentet automatisk. Du kan stadig hente dem under fanen Gratis spil.",
+    "description": "Settings: tip on the info icon next to \"Skip games\", shown on hover or tap. Free Games is the popup's tab: use the name it has in your language (freeGamesTab)."
+  },
+  "skipRulesOn": {
+    "message": "Til",
+    "description": "Settings: shown after \"Skip games\" while at least one rule is on."
+  },
+  "skipRulesOff": {
+    "message": "Fra",
+    "description": "Settings: shown after \"Skip games\" while no rule is on."
+  },
+  "skipAiDisclosed": {
+    "message": "Oplysning om generativ AI",
+    "description": "Settings, in Skip games: checkbox to skip games whose developer disclosed on Steam that generative AI was used to make them. Turning it on asks for access to api.steampowered.com. No \"With\": it follows the group's title, Skip games."
+  },
+  "skipMature": {
+    "message": "Voksent indhold",
+    "description": "Settings, in Skip games: checkbox to skip games Steam marks with mature content (nudity, sexual content, violence, gore). No \"With\": it follows the group's title, Skip games."
+  },
+  "skipTagsLabel": {
+    "message": "Mærker:",
+    "description": "Settings, in Skip games: label above the store tags a user can tick. A game with any of the checked tags is skipped."
+  },
+  "skipTagHorror": {
+    "message": "Horror",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagAnime": {
+    "message": "Anime",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagVisualNovel": {
+    "message": "Visuel roman",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagDatingSim": {
+    "message": "Dating-sim",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagEarlyAccess": {
+    "message": "Tidlig adgang",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagCasual": {
+    "message": "Casual",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagPuzzle": {
+    "message": "Puslespil",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagSimulation": {
+    "message": "Simulation",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagStrategy": {
+    "message": "Strategi",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagSports": {
+    "message": "Sport",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagRacing": {
+    "message": "Racerspil",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagShooter": {
+    "message": "Skydespil",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagSurvival": {
+    "message": "Overlevelse",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "skipTagMmo": {
+    "message": "Massivt multiplayer",
+    "description": "Settings, in Skip games: a Steam store tag. Use the name Steam's store shows for this tag in your language. If Steam has none in your language, use another store's name for the same category, or keep the English name: don't translate it word for word."
+  },
+  "gameSkipped": {
+    "message": "Sprunget over: $REASON$",
+    "description": "On a game in the Free Games tab, in its meta line: the user's Skip games rules keep this game from being claimed automatically, and why.",
+    "placeholders": {
+      "reason": {
+        "content": "$1",
+        "example": "mature content"
+      }
+    }
+  },
+  "skipReasonAi": {
+    "message": "AI-oplysning",
+    "description": "Why a game is skipped, after \"Skipped:\": its developer disclosed the use of generative AI."
+  },
+  "skipReasonMature": {
+    "message": "voksent indhold",
+    "description": "Why a game is skipped, after \"Skipped:\": Steam marks it with mature content."
+  },
+  "skipReasonRating": {
+    "message": "vurdering",
+    "description": "Why a game is skipped, after \"Skipped:\": its reviews are below the minimum rating set."
+  },
+  "pendingReasonGiftPageNotOpened": {
+    "message": "Gave-siden blev ikke åbnet",
+    "description": "In the Needs manual redeem list: the IndieGala page with a won key didn't open."
+  }
+}
